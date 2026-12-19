@@ -13,13 +13,14 @@ $execute if score #modify_entity_axis slothsdisplayeditor.modify matches 3 run d
 
 function quack:api/storage/euler_to_quaternion
 
-data modify storage kern:in matrixB set from storage quack:api quaternion
+data modify storage quack:api quaternions.b set from storage quack:api quaternion
 
-data modify storage kern:in matrixA set from entity @n[tag=sloths_display,tag=!sloths_display.locked] transformation.left_rotation
+data modify storage quack:api quaternions.a set from entity @n[tag=sloths_display,tag=!sloths_display.locked] transformation.left_rotation
 
-function kern-quaternion:mul
+#function quack:api/storage/multiply_quaternions
+function quack:api/storage/euler_to_quaternion
 
-data modify entity @n[tag=sloths_display,tag=!sloths_display.locked,distance=..10,type=#slothsdisplayeditor:display_entity] transformation.left_rotation set from storage kern:out matrix
+data modify entity @n[tag=sloths_display,tag=!sloths_display.locked,distance=..10,type=#slothsdisplayeditor:display_entity] transformation.left_rotation set from storage quack:api quaternions.out
 
 
 #data modify entity @s transformation.left_rotation set value {axis:[0.0f,0.0f,1.0f],angle:###}
