@@ -1,5 +1,4 @@
 {
-  "type": "minecraft:set_components",
   "components": {
     "minecraft:written_book_content": {
       "pages": [
@@ -26,7 +25,7 @@
               }
             },
             {
-              "text" : "→",
+              "text": "→",
               "color": "dark_gray",
               "underlined": false,
               "bold": false
@@ -74,7 +73,7 @@
               }
             },
             {
-              "text" : "→",
+              "text": "→",
               "color": "dark_gray",
               "underlined": false,
               "bold": false
@@ -94,7 +93,7 @@
               }
             },
             {
-              "text" : "→",
+              "text": "→",
               "color": "dark_gray",
               "underlined": false,
               "bold": false
@@ -114,7 +113,7 @@
               }
             },
             {
-              "text" : "→",
+              "text": "→",
               "color": "dark_gray",
               "underlined": false,
               "bold": false
@@ -122,7 +121,7 @@
             "\n\n",
             {
               "text": "ꜱᴇᴛ ᴛᴇxᴛ ᴅɪꜱᴘʟᴀʏ ᴛxᴛ",
-              "color" : "gold",
+              "color": "gold",
               "underlined": false,
               "click_event": {
                 "action": "run_command",
@@ -162,7 +161,7 @@
               }
             },
             {
-              "text" : "/",
+              "text": "/",
               "color": "dark_gray",
               "underlined": false,
               "bold": false
@@ -181,7 +180,7 @@
               }
             },
             {
-              "text" : " ᴅɪꜱᴘʟᴀʏ",
+              "text": " ᴅɪꜱᴘʟᴀʏ",
               "color": "dark_gray",
               "underlined": false,
               "bold": false
@@ -241,12 +240,13 @@
             },
             "\n\n",
             {
-              "text":"ꜱʟᴏᴛʜ'ꜱ ᴅɪꜱᴘʟᴀʏ ᴇᴅɪᴛᴏʀ\nʙʏ ꜱʟᴏᴛʜʏᴜᴡᴜ &\nᴄᴊᴅᴇᴠ",
+              "text": "ꜱʟᴏᴛʜ'ꜱ ᴅɪꜱᴘʟᴀʏ ᴇᴅɪᴛᴏʀ\nʙʏ ꜱʟᴏᴛʜʏᴜᴡᴜ &\nᴄᴊᴅᴇᴠ",
               "color": "light_purple",
               "bold": false,
               "italic": false,
-              "click_event":{
-                "action":"open_url","url":"https://modrinth.com/project/sloths-display-entity-editor"
+              "click_event": {
+                "action": "open_url",
+                "url": "https://modrinth.com/project/sloths-display-entity-editor"
               },
               "hover_event": {
                 "action": "show_text",
@@ -270,8 +270,8 @@
               "underlined": true,
               "bold": true,
               "click_event": {
-              "action": "run_command",
-              "command": "trigger slothsdisplayeditor.modify set 5"
+                "action": "run_command",
+                "command": "trigger slothsdisplayeditor.modify set 5"
               },
               "hover_event": {
                 "action": "show_text",
@@ -285,8 +285,8 @@
               "underlined": true,
               "bold": true,
               "click_event": {
-              "action": "run_command",
-              "command": "trigger slothsdisplayeditor.modify set 1"
+                "action": "run_command",
+                "command": "trigger slothsdisplayeditor.modify set 1"
               },
               "hover_event": {
                 "action": "show_text",
@@ -300,8 +300,8 @@
               "underlined": true,
               "bold": true,
               "click_event": {
-              "action": "run_command",
-              "command": "trigger slothsdisplayeditor.modify set 2"
+                "action": "run_command",
+                "command": "trigger slothsdisplayeditor.modify set 2"
               },
               "hover_event": {
                 "action": "show_text",
@@ -315,9 +315,9 @@
               "underlined": true,
               "bold": true,
               "click_event": {
-              "action": "run_command",
-              "command": "trigger slothsdisplayeditor.modify set 22"
-                },
+                "action": "run_command",
+                "command": "trigger slothsdisplayeditor.modify set 22"
+              },
               "hover_event": {
                 "action": "show_text",
                 "value": "Creates a piston head display\nRequires you to hold a piston in offhand\nConsumes 1 piston from offhand\nOnly way to create a piston head from the book"
@@ -873,7 +873,6 @@
               "color": "dark_green",
               "underlined": false
             },
-
             {
               "text": "| ",
               "color": "dark_gray",
@@ -1066,7 +1065,6 @@
               "color": "dark_red",
               "underlined": false
             },
-
             {
               "text": "| ",
               "color": "dark_gray",
@@ -1617,7 +1615,7 @@
               "color": "dark_gray"
             },
             "\n",
-           {
+            {
               "text": "ʙʟᴏᴄᴋ ʙʀɪɢʜᴛɴᴇꜱꜱ",
               "bold": false,
               "underlined": true,
@@ -2168,7 +2166,7 @@
             },
             "\n",
             "\n",
-                        {
+            {
               "text": "ʙɪʟʟʙᴏᴀʀᴅ",
               "bold": false,
               "underlined": true,
@@ -2826,7 +2824,8 @@
           ]
         ],
         [
-          [{
+          [
+            {
               "text": "ʙʟᴏᴄᴋ ᴘʀᴏᴘᴇʀᴛɪᴇꜱ",
               "bold": false,
               "underlined": true,
@@ -4451,7 +4450,7 @@
                 "command": "trigger slothsdisplayeditor.modify set 423001"
               }
             },
-          "\n",
+            "\n",
             {
               "text": "ɴᴏɴᴇ",
               "color": "dark_aqua",
@@ -4494,7 +4493,7 @@
                 "command": "trigger slothsdisplayeditor.modify set 423102"
               }
             },
-          "\n",
+            "\n",
             {
               "text": "ʟᴏᴡ",
               "color": "dark_aqua",
@@ -5002,7 +5001,7 @@
                 "command": "trigger slothsdisplayeditor.modify set 432001"
               }
             },
-          "\n",
+            "\n",
             {
               "text": "ʙᴏᴛᴛᴏᴍ",
               "color": "dark_aqua",
@@ -5033,7 +5032,7 @@
         ],
         [
           [
-           {
+            {
               "text": "ʜᴀɴɢɪɴɢ",
               "bold": false,
               "underlined": true,
@@ -9583,7 +9582,7 @@
             {
               "text": "ᴛʏᴘᴇ",
               "bold": false,
-            "underlined": true,
+              "underlined": true,
               "color": "dark_gray"
             },
             "\n",
@@ -9770,7 +9769,7 @@
             {
               "text": "ᴠᴀᴜʟᴛ ꜱᴛᴀᴛᴇ",
               "bold": false,
-            "underlined": true,
+              "underlined": true,
               "color": "dark_gray"
             },
             "\n",
@@ -9833,7 +9832,6 @@
                 "command": "trigger slothsdisplayeditor.modify set 489003"
               }
             }
-            
           ]
         ],
         [
@@ -10035,7 +10033,6 @@
       "generation": 3,
       "resolved": true
     }
-  }
+  },
+  "function": "minecraft:set_components"
 }
-
-
