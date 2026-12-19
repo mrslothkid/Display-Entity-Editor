@@ -130,10 +130,24 @@
               },
               "hover_event": {
                 "action": "show_text",
-                "value": "Click to match Text Display Text to book contents of Book & Quill in offhand"
+                "value": "Click to match Text Display Text to [page 1] book contents of Book & Quill in offhand"
               }
             },
-            "\n\n",
+            "\n",
+            {
+              "text": "ᴀᴅᴅ ᴛᴇxᴛ ᴅɪꜱᴘʟᴀʏ ᴛxᴛ",
+              "color" : "gold",
+              "underlined": false,
+              "click_event": {
+                "action": "run_command",
+                "command": "trigger slothsdisplayeditor.modify set 95008"
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Click to Append Text Display Text with [page 1] book contents of Book & Quill in offhand"
+              }
+            },
+            "\n",
             {
               "text": "ʜɪɢʜʟɪɢʜᴛ ᴅɪꜱᴘʟᴀʏ",
               "color": "gold",
@@ -213,14 +227,14 @@
             },
             "\n\n",
             {
-              "text": "v2.0",
+              "text": "v2.1",
               "color": "dark_aqua",
               "bold": false,
               "underlined": false,
               "italic": false,
               "hover_event": {
                 "action": "show_text",
-                "value": "Book Version: 2.0 Beta"
+                "value": "Book Version: 2.1"
               }
             },
             "\n\n",
