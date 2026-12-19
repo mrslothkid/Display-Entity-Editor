@@ -1,6 +1,6 @@
 
 
-scoreboard objectives add slothsdisplayeditor.modify trigger modify_display
+scoreboard objectives add slothsdisplayeditor.modify trigger "modify_display"
 function quack:api/create_scoreboards
 
 scoreboard players set #neg1 slothsdisplayeditor.modify -1
