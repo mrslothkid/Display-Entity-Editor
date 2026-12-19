@@ -47,7 +47,7 @@ execute if entity @s[nbt={block_state:{Name:"minecraft:powder_snow"}}] run retur
 execute if entity @s[nbt={block_state:{Name:"minecraft:fire"}}] run return run data modify entity @n[type=item,distance=..3] Item.id set value "minecraft:flint_and_steel"
 
 
-data modify entity @n[type=item,distance=..3] Item.id set from entity @n[type=block_display,tag=sloths_display,tag=!sloths_display.locked] block_state
+data modify entity @n[type=item,distance=..3] Item.id set from entity @n[type=block_display,tag=sloths_display,tag=!sloths_display.locked] block_state.Name
 
 
 
