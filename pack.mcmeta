@@ -2,8 +2,12 @@
   "pack": {
     "pack_format": 94,
     "description": "Sloths Display Entity Editor Datapack",
-        "min_format": 94,
-        "max_format": 94
+    "min_format": 71,
+    "max_format": [107, 1],
+    "supported_formats": {
+      "min_inclusive": 71,
+      "max_inclusive": 107
+    }
   }
 }
 
