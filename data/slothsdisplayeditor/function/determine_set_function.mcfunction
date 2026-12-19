@@ -1,6 +1,6 @@
 
 #tellraw @a {score:{name:"@s",objective:slothsdisplayeditor.modify}}
-data modify storage slothsdisplayeditor:temp playerinput set from entity @s equipment.offhand.components."minecraft:writable_book_content".pages[0].raw
+data modify storage slothsdisplayeditor:temp playerinput set from entity @s Inventory[{Slot:-106b}].components."minecraft:writable_book_content".pages[0].raw
 
 #set text display text
 execute if score @s slothsdisplayeditor.modify matches 95000 run return run function slothsdisplayeditor:display/text with storage slothsdisplayeditor:temp

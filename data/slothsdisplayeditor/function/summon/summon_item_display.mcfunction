@@ -2,8 +2,8 @@ execute unless items entity @s weapon.offhand * run return run tellraw @s [{"tex
 
 execute at @s align xyz run summon item_display ~0.5 ~0.5 ~0.5 {Tags:["sloths_new_display", "sloths_display"]}
 
-execute if data entity @s equipment.offhand.id run data modify entity @n[type=item_display,tag=sloths_new_display] item set from entity @s equipment.offhand
-execute unless data entity @s equipment.offhand.id run kill @n[type=item_display,tag=sloths_new_display]
+execute if data entity @s Inventory[{Slot:-106b}].id run data modify entity @n[type=item_display,tag=sloths_new_display] item set from entity @s Inventory[{Slot:-106b}]
+execute unless data entity @s Inventory[{Slot:-106b}].id run kill @n[type=item_display,tag=sloths_new_display]
 
 tag @e[type=item_display,tag=sloths_new_display] remove sloths_new_display
 

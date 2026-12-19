@@ -4,12 +4,12 @@ execute at @s align xyz run summon block_display ~0.5 ~0.5 ~0.5 {Tags:["sloths_n
 #execute at @s align xyz run summon block_display ~ ~ ~ {Tags:["sloths_new_display", "sloths_display"]}
 
 
-execute if data entity @s equipment.offhand.id run data modify entity @n[type=block_display,tag=sloths_new_display] block_state.Name set from entity @s equipment.offhand.id
+execute if data entity @s Inventory[{Slot:-106b}].id run data modify entity @n[type=block_display,tag=sloths_new_display] block_state.Name set from entity @s Inventory[{Slot:-106b}].id
 #certain blocks have to be changed because the items have different ids to the blocks
 function slothsdisplayeditor:summon/summon_block_change_block
 
 
-execute unless data entity @s equipment.offhand.id run kill @n[type=block_display,tag=sloths_new_display]
+execute unless data entity @s Inventory[{Slot:-106b}].id run kill @n[type=block_display,tag=sloths_new_display]
 
 data modify entity @n[type=block_display,tag=sloths_new_display] transformation.translation set value [-0.5,-0.5,-0.5]
 
