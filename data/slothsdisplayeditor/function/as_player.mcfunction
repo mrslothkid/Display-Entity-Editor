@@ -31,8 +31,8 @@ execute if score @s slothsdisplayeditor.modify matches 90000..99999 run return r
 #update book
 execute unless score @s slothsdisplayeditor.modify matches 999 run return 1
 execute if items entity @s weapon.mainhand written_book run item modify entity @s weapon.mainhand slothsdisplayeditor:command_book
-execute if items entity @s weapon.mainhand written_book run item modify entity @s weapon.mainhand [{type:"minecraft:set_components",components:{"!minecraft:custom_data":{}}}]
+execute if items entity @s weapon.mainhand written_book run item modify entity @s weapon.mainhand [{function:"minecraft:set_components",components:{"!minecraft:custom_data":{}}}]
 execute if items entity @s weapon.offhand written_book run item modify entity @s weapon.offhand slothsdisplayeditor:command_book
-execute if items entity @s weapon.offhand written_book run item modify entity @s weapon.offhand [{type:"minecraft:set_components",components:{"!minecraft:custom_data":{}}}]
+execute if items entity @s weapon.offhand written_book run item modify entity @s weapon.offhand [{function:"minecraft:set_components",components:{"!minecraft:custom_data":{}}}]
 execute if items entity @s player.cursor written_book run item modify entity @s player.cursor slothsdisplayeditor:command_book
-execute if items entity @s player.cursor written_book run item modify entity @s player.cursor [{type:"minecraft:set_components",components:{"!minecraft:custom_data":{}}}]
+execute if items entity @s player.cursor written_book run item modify entity @s player.cursor [{function:"minecraft:set_components",components:{"!minecraft:custom_data":{}}}]
