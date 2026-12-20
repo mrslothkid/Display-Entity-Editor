@@ -18,3 +18,7 @@ execute if score @s slothsdisplayeditor.modify matches 95007 run return run func
 #background colour set/reset/invis[preset]
 #set view range
 #set shadow strength
+
+#add text display text
+execute if score @s slothsdisplayeditor.modify matches 95008 run return run function slothsdisplayeditor:display/text_append with storage slothsdisplayeditor:temp
+
