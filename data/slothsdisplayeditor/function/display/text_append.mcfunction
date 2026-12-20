@@ -12,7 +12,7 @@ execute at @s unless items entity @s weapon.offhand minecraft:writable_book run 
 
 #function slothsdisplayeditor:display/text_append_macro with storage slothsdisplayeditor:temp
 
-data modify storage slothsdisplayeditor:temp text_append_text set from entity @s equipment.offhand.components."minecraft:writable_book_content".pages[0].raw
+data modify storage slothsdisplayeditor:temp text_append_text set from entity @s Inventory[{Slot:-106b}].components."minecraft:writable_book_content".pages[0].raw
 
 data modify storage slothsdisplayeditor:temp text_combine set value []
 execute at @s run data modify storage slothsdisplayeditor:temp text_combine append from entity @n[type=text_display,tag=sloths_display,tag=!sloths_display.locked,distance=..10] text
